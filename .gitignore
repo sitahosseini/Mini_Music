@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+.venv/
+venv/
+
+# Build files
+build/
+dist/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local music files
+*.mp3
+*.wav
+*.flac
+*.m4a
+*.ogg
+
+# Temporary files
+*.log
+.DS_Store
